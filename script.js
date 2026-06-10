@@ -522,24 +522,24 @@ class TerminalResume {
   }
 
   printWelcomeMessage(outputElement = this.output) {
-    const asciiArt = `███╗   ███╗ █████╗ ██████╗ ██╗ ██████╗
-████╗ ████║██╔══██╗██╔══██╗██║██╔═══██╗
-██╔████╔██║███████║██████╔╝██║██║   ██║
-██║╚██╔╝██║██╔══██║██╔══██╗██║██║   ██║
-██║ ╚═╝ ██║██║  ██║██║  ██║██║╚██████╔╝
-╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝ ╚═════╝ `;
+    const asciiArt = `███╗   ███╗ █████╗ ███╗   ██╗████████╗██╗  ██╗ █████╗ ███╗   ██╗
+████╗ ████║██╔══██╗████╗  ██║╚══██╔══╝██║  ██║██╔══██╗████╗  ██║
+██╔████╔██║███████║██╔██╗ ██║   ██║   ███████║███████║██╔██╗ ██║
+██║╚██╔╝██║██╔══██║██║╚██╗██║   ██║   ██╔══██║██╔══██║██║╚██╗██║
+██║ ╚═╝ ██║██║  ██║██║ ╚████║   ██║   ██║  ██║██║  ██║██║ ╚████║
+╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝`;
 
-    const divider = "─────────────────────────────────────────────────";
+    const divider = "──────────────────────────────────────────────────────────────────";
 
     const welcome =
       this.wrapWithColor(asciiArt + "\n", "#d4843e") +
       this.wrapWithColor(divider + "\n", "#555555") +
       this.wrapWithColor(
-        "              Interactive Terminal Resume\n",
+        "                    Interactive Terminal Resume\n",
         "#888888"
       ) +
       this.wrapWithColor(
-        "         Software Engineer • Cloud Architect • Tech Lead\n",
+        "       Data Scientist & AI Automation Expert • Portfolio 2026\n",
         "#666666"
       ) +
       this.wrapWithColor(divider + "\n\n", "#555555") +
@@ -651,11 +651,11 @@ ${this.wrapWithColor(
   "#ff8c00"
 )}
 ${this.wrapWithColor("│", "#ff8c00")} ${this.wrapWithColor(
-      "Senior software engineer with more than 10 years of",
+      "Founder @ NexAgent | Data Scientist",
       "#ffffff"
     )}
 ${this.wrapWithColor("│", "#ff8c00")} ${this.wrapWithColor(
-      "programming experience.",
+      "Turning AI into real business results — not just demos.",
       "#ffffff"
     )}
 ${this.wrapWithColor(
@@ -663,29 +663,39 @@ ${this.wrapWithColor(
   "#ff8c00"
 )}
 
-${this.wrapWithColor("⚡ Experience", "#ff8c00")}
+${this.wrapWithColor("⚡ What I Build", "#ff8c00")}
 ${this.wrapWithColor(
-  "   Building scalable and efficient software solutions using",
+  "   AI agents, chatbots, CRM pipelines, ML models,",
   "#ffffff"
 )}
-${this.wrapWithColor("   React, JavaScript, and Google Cloud", "#ff8c00")}
+${this.wrapWithColor(
+  "   and custom LLM integrations — that eliminate manual",
+  "#ffffff"
+)}
+${this.wrapWithColor("   work and help businesses scale faster.", "#ff8c00")}
 
-${this.wrapWithColor("⚡ Passion", "#ff8c00")}
+${this.wrapWithColor("⚡ Beyond Building", "#ff8c00")}
 ${this.wrapWithColor(
-  "   Transforming innovative ideas into high-quality applications",
+  "   I break down AI on LinkedIn — helping founders, teams,",
   "#ffffff"
 )}
 ${this.wrapWithColor(
-  "   with elegant and efficient implementations",
+  "   and operators actually understand and use it to grow.",
   "#ffffff"
 )}
 
-${this.wrapWithColor("⚡ Strengths", "#ff8c00")}
+${this.wrapWithColor("⚡ Tools", "#ff8c00")}
 ${this.wrapWithColor(
-  "   Strong team player with expertise in designing robust,",
+  "   Python, SQL, Make.com, Zapier, n8n, LangChain, LangGraph,",
   "#ffffff"
 )}
-${this.wrapWithColor("   high-performance systems", "#ffffff")}
+${this.wrapWithColor("   CrewAI, OpenAI, Scikit-Learn, Pandas.", "#ffffff")}
+
+${this.wrapWithColor("⚡ Location", "#ff8c00")}
+${this.wrapWithColor(
+  "   Surat, Gujarat, India 🇮🇳",
+  "#ffffff"
+)}
 
 ${this.wrapWithColor(
   "╭───────────────────────────────────────────────────────╮",
@@ -780,138 +790,79 @@ ${this.wrapWithColor(
   showExperience(outputElement = this.output) {
     const experience = `<span style="color: #ffff00; font-weight: bold;">💼 Professional Experience</span>
 
-<span style="color: #00ffff;">UNICEPTA | Senior Software Engineer</span>
+<span style="color: #00ffff;">NEXAGENT | Founder</span>
 ${this.wrapWithColor(
-  "Jul 2020 - Present | Cologne, Germany | 450+ employees",
+  "Oct 2025 - Present | Surat, Gujarat, India",
   "#ffffff"
 )}
 ${this.wrapWithColor(
-  "Visionary, AI-powered Media & Data Intelligence Solutions",
+  "AI & automation agency for business scaling",
   "#98fb98"
 )}
 
-• ${this.wrapWithColor("Part of Core team", "#ffa07a")} - ${this.wrapWithColor(
-      "Architect and part of every decision.",
+• ${this.wrapWithColor("AI Agency Founding", "#ffa07a")} - ${this.wrapWithColor(
+      "Founded an AI & automation agency helping businesses build scalable, automated workflows.",
       "#ffffff"
     )}
-• ${this.wrapWithColor(
-      "Microservices engineer",
-      "#ffa07a"
-    )} - ${this.wrapWithColor(
-      "Designed and build services for distributed system",
+• ${this.wrapWithColor("AI Agents & Chatbots", "#ffa07a")} - ${this.wrapWithColor(
+      "Designed and deployed AI agents, chatbots, and multi-step automation pipelines for clients.",
       "#ffffff"
     )}
-• ${this.wrapWithColor("Pipeline engineer", "#ffa07a")} - ${this.wrapWithColor(
-      "Google cloud engineer for data pipeline",
+• ${this.wrapWithColor("Sales & Lead Automation", "#ffa07a")} - ${this.wrapWithColor(
+      "Built lead generation and sales automation systems using Make, Zapier, and custom logic.",
       "#ffffff"
     )}
-• ${this.wrapWithColor("Fullstack engineer", "#ffa07a")} - ${this.wrapWithColor(
-      "Wrote and reviewed code for front/back/cloud.",
+• ${this.wrapWithColor("Client Projects", "#ffa07a")} - ${this.wrapWithColor(
+      "Managed end-to-end client projects from discovery to deployment.",
       "#ffffff"
     )}
 
 ${this.wrapWithColor("Technologies used:", "#00ffff")} ${this.wrapWithColor(
-      "Typescript, React, NodeJs, Poetry, PyTest, ReactJS, Jest, Cypress, ES6, ElasticSearch, Google Cloud, JIRA, Firebase, Kubernetes, Data Flow",
+      "Make.com, Zapier, n8n, LangChain, LangGraph, OpenAI, Python, SQL, API integrations",
       "#87cefa"
     )}
 
-<span style="color: #00ffff;">RITECH SOLUTIONS | Senior Software Engineer</span>
+<span style="color: #00ffff;">BULDRR AI | Automation Developer</span>
 ${this.wrapWithColor(
-  "Jul 2018 – Jul 2020 | Tirana, Albania | 100-150 employees",
+  "Sep 2025 - Nov 2025 | India",
   "#ffffff"
 )}
+${this.wrapWithColor(
+  "AI automation development for client projects",
+  "#98fb98"
+)}
 
-• ${this.wrapWithColor("Part of Core team", "#ffa07a")} - ${this.wrapWithColor(
-      "Team that leads company tech decisions",
+• ${this.wrapWithColor("Automation Development", "#ffa07a")} - ${this.wrapWithColor(
+      "Developed intelligent automation workflows and AI-driven systems for clients.",
       "#ffffff"
     )}
-• ${this.wrapWithColor("Tech interviewer", "#ffa07a")} - ${this.wrapWithColor(
-      "Interview potential candidates.",
-      "#ffffff"
-    )}
-• ${this.wrapWithColor("Microsoft project", "#ffa07a")} - ${this.wrapWithColor(
-      "IOT marketing project in every Microsoft store.",
-      "#ffffff"
-    )}
-• ${this.wrapWithColor("Fullstack engineer", "#ffa07a")} - ${this.wrapWithColor(
-      "Wrote and reviewed code for big projects.",
-      "#ffffff"
-    )}
-• ${this.wrapWithColor(
-      "AppriseMobile Tech Lead",
-      "#ffa07a"
-    )} - ${this.wrapWithColor(
-      "CRM for Toyota and corporates in USA",
+• ${this.wrapWithColor("AI Pipeline Building", "#ffa07a")} - ${this.wrapWithColor(
+      "Built end-to-end automation pipelines integrating APIs, LLMs, and business tools.",
       "#ffffff"
     )}
 
 ${this.wrapWithColor("Technologies used:", "#00ffff")} ${this.wrapWithColor(
-      "JavaScript, Python, pandas, NodeJs, ReactJS, Chai, Sinon, Mocha, ES6, ElasticSearch, Redis, Nginx, Gulp, JIRA, Docker, Azure, AWS, MongoDB",
+      "Python, n8n, Make.com, OpenAI APIs, LangChain, SQL",
       "#87cefa"
     )}
 
-<span style="color: #00ffff;">GUTENBERG TECHNOLOGY | Software Engineering</span>
+<span style="color: #00ffff;">AI CONTENT CREATOR | 2024 - Present</span>
 ${this.wrapWithColor(
-  "Feb 2017 – Aug 2018 | Paris, France | 50-100 employees",
-  "#ffffff"
+  "Creating educational content on AI, automation & LLMs",
+  "#98fb98"
 )}
 
-• ${this.wrapWithColor(
-      "Fullstack developer",
-      "#ffa07a"
-    )} - ${this.wrapWithColor(
-      "Frontend and backend (real-time publisher platform) used by National Geographics, IUBH, Fujitsu",
+• ${this.wrapWithColor("Content Creation", "#ffa07a")} - ${this.wrapWithColor(
+      "Creating content on AI tools, agents, and automation to help people leverage AI to grow.",
       "#ffffff"
     )}
-• ${this.wrapWithColor("MEFIO developer", "#ffa07a")} - ${this.wrapWithColor(
-      "Highly available publisher platform",
-      "#ffffff"
-    )}
-• ${this.wrapWithColor(
-      "Webreader developer",
-      "#ffa07a"
-    )} - ${this.wrapWithColor(
-      "reader platform, e-Learning platform",
-      "#ffffff"
-    )}
-• ${this.wrapWithColor("SaaS developer", "#ffa07a")} - ${this.wrapWithColor(
-      "Integrated strategy to migrate from manual sales to SaaS",
+• ${this.wrapWithColor("LinkedIn Newsletter", "#ffa07a")} - ${this.wrapWithColor(
+      '"Will AI Take Your Job?" — Published on LinkedIn.',
       "#ffffff"
     )}
 
-${this.wrapWithColor("Technologies used:", "#00ffff")} ${this.wrapWithColor(
-      "Python, ES6, ElasticSearch, Redis, Nginx, npm, Gulp, JIRA, Docker, AWS S3, RethinkDB, ReactJS, NodeJS, AngularJS, JavaScript",
-      "#87cefa"
-    )}
-
-<span style="color: #00ffff;">GROUP OF COMPANIES | Software Engineer</span>
-${this.wrapWithColor(
-  "Mar 2015 – Feb 2017 | Tirana, Albania | 5-30 employees",
-  "#ffffff"
-)}
-
-• ${this.wrapWithColor("Software developer", "#ffa07a")} - ${this.wrapWithColor(
-      "Developed web and native projects",
-      "#ffffff"
-    )}
-• ${this.wrapWithColor("Bar management app", "#ffa07a")} - ${this.wrapWithColor(
-      "Developed app for bar/restaurant management.",
-      "#ffffff"
-    )}
-• ${this.wrapWithColor(
-      "Bank system optimisation",
-      "#ffa07a"
-    )} - ${this.wrapWithColor(
-      "Optimised aggregation from 11h to 1h",
-      "#ffffff"
-    )}
-• ${this.wrapWithColor("UKD developer", "#ffa07a")} - ${this.wrapWithColor(
-      "Water supply billing process for Albania, Government project",
-      "#ffffff"
-    )}
-
-${this.wrapWithColor("Technologies used:", "#00ffff")} ${this.wrapWithColor(
-      "Typescript, Python, Gulp, Docker, MongoDB, ReactJS, NodeJs, AngularJS, JavaScript, Java",
+${this.wrapWithColor("Platforms:", "#00ffff")} ${this.wrapWithColor(
+      "LinkedIn, Instagram (@manthankachhadiyaa)",
       "#87cefa"
     )}`;
 
@@ -929,7 +880,7 @@ ${this.wrapWithColor(
   "#ff8c00"
 )}
 ${this.wrapWithColor("│", "#ff8c00")}${this.wrapWithColor(
-      " Bachelor of Computer Science ",
+      " Bachelor of Information Technology ",
       "#ffffff"
     )}${this.wrapWithColor("│", "#ff8c00")}
 ${this.wrapWithColor(
@@ -938,15 +889,15 @@ ${this.wrapWithColor(
 )}
 
 ${this.wrapWithColor("🏛️ Institution:", "#ff8c00")} ${this.wrapWithColor(
-      "University of Tirana",
+      "Gujarat Technological University",
       "#ffffff"
     )}
 ${this.wrapWithColor("📅 Duration:", "#ff8c00")}    ${this.wrapWithColor(
-      "2013 - 2016",
+      "2024 - 2028 (In Progress)",
       "#ffffff"
     )}
 ${this.wrapWithColor("📍 Location:", "#ff8c00")}    ${this.wrapWithColor(
-      "Tirana, Albania",
+      "Gujarat, India",
       "#ffffff"
     )}
 
@@ -970,32 +921,14 @@ ${this.wrapWithColor(
   }
 
   showSkills(outputElement = this.output) {
-    const skills = `<span style="color: #ffff00; font-weight: bold;">🛠️ PROGRAMMING</span>
+    const skills = `<span style="color: #ffff00; font-weight: bold;">🛠️ SKILLS</span>
 
-• ${this.wrapWithColor("Typescript", "#ffffff")}
-• ${this.wrapWithColor("Python", "#ffffff")}
-• ${this.wrapWithColor("Javascript", "#ffffff")}
-• ${this.wrapWithColor("Node", "#ffffff")}
-• ${this.wrapWithColor("React", "#ffffff")}
-• ${this.wrapWithColor("Angular", "#ffffff")}
-• ${this.wrapWithColor("Google Cloud", "#ffffff")}
-• ${this.wrapWithColor("AWS", "#ffffff")}
-• ${this.wrapWithColor("Azure", "#ffffff")}
-• ${this.wrapWithColor("Docker", "#ffffff")}
-• ${this.wrapWithColor("Terraform", "#ffffff")}
-• ${this.wrapWithColor("Kubernetes", "#ffffff")}
-• ${this.wrapWithColor("Java", "#ffffff")}
-• ${this.wrapWithColor("Kotlin", "#ffffff")}
-• ${this.wrapWithColor("MongoDB", "#ffffff")}
-• ${this.wrapWithColor("RethinkDB", "#ffffff")}
-• ${this.wrapWithColor("Jest", "#ffffff")}
-• ${this.wrapWithColor("ElasticSearch", "#ffffff")}
-• ${this.wrapWithColor("GraphQL", "#ffffff")}
-• ${this.wrapWithColor("Express", "#ffffff")}
-• ${this.wrapWithColor("Redis", "#ffffff")}
-• ${this.wrapWithColor("SQL", "#ffffff")}
-• ${this.wrapWithColor("HTML", "#ffffff")}
-• ${this.wrapWithColor("CSS", "#ffffff")}`;
+• ${this.wrapWithColor("Python & R Programming", "#ffffff")}
+• ${this.wrapWithColor("Machine Learning & Deep Learning (Scikit-Learn, PyTorch, TensorFlow)", "#ffffff")}
+• ${this.wrapWithColor("Natural Language Processing (NLP) & LLM Fine-Tuning", "#ffffff")}
+• ${this.wrapWithColor("AI Automation & Agentic Workflows (CrewAI, LangGraph, n8n, Make.com)", "#ffffff")}
+• ${this.wrapWithColor("Data Engineering & Databases (SQL, PostgreSQL, MongoDB, Pinecone, Redis)", "#ffffff")}
+• ${this.wrapWithColor("MLOps & Cloud Infrastructure (Docker, Git/GitHub, AWS, MLflow)", "#ffffff")}`;
 
     const skillsDiv = document.createElement("div");
     skillsDiv.innerHTML = skills;
@@ -1008,7 +941,7 @@ ${this.wrapWithColor(
 
 ${this.wrapWithColor("┌────────────────────────────────────────┐", "#ff8c00")}
 ${this.wrapWithColor("│", "#ff8c00")} ${this.wrapWithColor(
-      "Let's connect and create something great!",
+      "Let's build something amazing together!",
       "#ffffff"
     )} ${this.wrapWithColor("│", "#ff8c00")}
 ${this.wrapWithColor("└────────────────────────────────────────┘", "#ff8c00")}
@@ -1017,23 +950,7 @@ ${this.wrapWithColor("✉", "#ff8c00")}  ${this.wrapWithColor(
       "Email:",
       "#ff8c00"
     )} ${this.wrapWithColor(
-      '<a href="mailto:marjoballabani@gmail.com" style="color: #ffffff; text-decoration: none;">marjoballabani@gmail.com</a>',
-      "#ffffff"
-    )}
-
-${this.wrapWithColor("🌐", "#ff8c00")}  ${this.wrapWithColor(
-      "Website:",
-      "#ff8c00"
-    )} ${this.wrapWithColor(
-      '<a href="https://marjoballabani.me" target="_blank" style="color: #ffffff; text-decoration: none;">marjoballabani.me</a>',
-      "#ffffff"
-    )}
-
-${this.wrapWithColor("⚡", "#ff8c00")}  ${this.wrapWithColor(
-      "Github:",
-      "#ff8c00"
-    )} ${this.wrapWithColor(
-      '<a href="https://github.com/marjoballabani" target="_blank" style="color: #ffffff; text-decoration: none;">github.com/marjoballabani</a>',
+      '<a href="mailto:manthankachhadiya11@gmail.com" style="color: #ffffff; text-decoration: none;">manthankachhadiya11@gmail.com</a>',
       "#ffffff"
     )}
 
@@ -1041,13 +958,37 @@ ${this.wrapWithColor("💼", "#ff8c00")}  ${this.wrapWithColor(
       "LinkedIn:",
       "#ff8c00"
     )} ${this.wrapWithColor(
-      '<a href="https://linkedin.com/in/marjo-ballabani" target="_blank" style="color: #ffffff; text-decoration: none;">linkedin.com/in/marjo-ballabani</a>',
+      '<a href="https://www.linkedin.com/in/manthankachhadiyaa/" target="_blank" style="color: #ffffff; text-decoration: none;">linkedin.com/in/manthankachhadiyaa</a>',
+      "#ffffff"
+    )}
+
+${this.wrapWithColor("📸", "#ff8c00")}  ${this.wrapWithColor(
+      "Instagram:",
+      "#ff8c00"
+    )} ${this.wrapWithColor(
+      '<a href="https://www.instagram.com/manthankachhadiyaa" target="_blank" style="color: #ffffff; text-decoration: none;">@manthankachhadiyaa</a>',
+      "#ffffff"
+    )}
+
+${this.wrapWithColor("📢", "#ff8c00")}  ${this.wrapWithColor(
+      "WhatsApp Channel:",
+      "#ff8c00"
+    )} ${this.wrapWithColor(
+      '<a href="https://whatsapp.com/channel/0029Vb8HUTI8aKvDzLEYOx0B" target="_blank" style="color: #ffffff; text-decoration: none;">Join my WhatsApp Channel</a>',
+      "#ffffff"
+    )}
+
+${this.wrapWithColor("📰", "#ff8c00")}  ${this.wrapWithColor(
+      "Newsletter:",
+      "#ff8c00"
+    )} ${this.wrapWithColor(
+      '<a href="https://www.linkedin.com/newsletters/will-ai-take-your-job%3F-7459650056686665729" target="_blank" style="color: #ffffff; text-decoration: none;">Will AI Take Your Job? (LinkedIn Newsletter)</a>',
       "#ffffff"
     )}
 
 ${this.wrapWithColor("╭────────────────────────────────────────╮", "#ff8c00")}
 ${this.wrapWithColor("│", "#ff8c00")} ${this.wrapWithColor(
-      "Feel free to reach out for opportunities!",
+      "Open to collaborations & AI automation projects!",
       "#ffffff"
     )} ${this.wrapWithColor("│", "#ff8c00")}
 ${this.wrapWithColor("╰────────────────────────────────────────╯", "#ff8c00")}`;
@@ -1094,34 +1035,103 @@ ${this.wrapWithColor("╰──────────────────�
   loadProjects() {
     this.projects = [
       {
-        title: "Interactive Terminal Resume",
-        description: "A unique terminal-based resume with interactive features",
-        image: "path/to/project-image.jpg",
-        technologies: ["JavaScript", "HTML", "CSS"],
-        demo: "https://demo.example.com",
-        repo: "https://github.com/example/repo",
+        title: "Intelligent Medical Data Extraction",
+        description: "Python-based NLP system extracting structured data (diagnoses, medicines, dosages) from medical text using LangChain and vector databases.",
+        emoji: "🏥",
+        technologies: ["NLP", "FastAPI", "Streamlit", "LangChain"],
+        demo: "https://www.linkedin.com/posts/manthankachhadiyaa_just-built-medical-ai-extractor-activity-7355285462527184897-oLV4",
       },
-      // Add more projects
+      {
+        title: "Personal Expense Management System",
+        description: "Secure, user-friendly expense tracker with visualization, authentication, and categorization using Python, SQL, and Streamlit.",
+        emoji: "💰",
+        technologies: ["MySQL", "Streamlit", "FastAPI", "Python"],
+        demo: "https://www.linkedin.com/posts/manthankachhadiyaa_just-built-a-simple-yet-powerful-expense-activity-7353767290154172417-VgeQ",
+      },
+      {
+        title: "Power BI & SQL Analytics Dashboard",
+        description: "Interactive dashboard analyzing sales, inventory, and KPIs. Delivers real-time business insights and data visualization.",
+        emoji: "📊",
+        technologies: ["Power BI", "Excel", "MySQL", "SQL"],
+        demo: "https://www.linkedin.com/posts/manthankachhadiyaa_dataanalytics-powerbi-sql-activity-7360216694667018240-hP_S",
+      },
+      {
+        title: "Customer Support Email Automation System",
+        description: "AI inbox monitor that automatically classifies emails, drafts contextual responses using Gemini, and prepares drafts in Gmail.",
+        emoji: "✉️",
+        technologies: ["n8n", "Gemini", "Gmail API", "Automation"],
+        demo: "https://www.linkedin.com/posts/manthankachhadiyaa_nocode-automation-aiagents-activity-7354394017356267520-2pA8",
+      },
+      {
+        title: "Business Task Automation (99% Success)",
+        description: "n8n automation framework improving autonomous agent success rates to 99% using smart retries, error recovery, and workflow optimization.",
+        emoji: "⚡",
+        technologies: ["n8n", "Gemini", "Lovable", "AI Agents"],
+        demo: "https://www.linkedin.com/posts/manthankachhadiyaa_nocode-automation-n8n-activity-7356221501617938432--F5m",
+      },
+      {
+        title: "AI Assistant \"JARVIS\"-Style",
+        description: "Voice-activated, hands-free personal assistant orchestrating system actions. No-code workflows with human-like speech response.",
+        emoji: "🎤",
+        technologies: ["n8n", "ChatGPT", "ElevenLabs", "Lovable"],
+        demo: "https://www.linkedin.com/posts/manthankachhadiyaa_meet-jarvis-my-personal-automation-assistant-activity-7354094810841972738-yN00",
+      },
+      {
+        title: "AI-Powered Lead Automation",
+        description: "End-to-end lead workflow executing outbound calling, automated CRM updates, and personalized email follow-ups with zero manual entry.",
+        emoji: "🎯",
+        technologies: ["Make.com", "Airtable", "GPT", "Vapi"],
+        demo: "https://www.linkedin.com/posts/manthankachhadiyaa_automation-salesautomation-airtable-activity-7355650817980256256-sZ5v",
+      },
+      {
+        title: "City Gym Finder — Google Opal",
+        description: "Google Maps integration querying and listing top-rated local gyms in any city, featuring ratings, contact information, and websites.",
+        emoji: "🔮",
+        technologies: ["Google Opal", "Google Maps", "No-Code"],
+        demo: "https://www.linkedin.com/posts/manthankachhadiyaa_googleopal-nocode-automation-activity-7358051670192230401-IQQh",
+      },
+      {
+        title: "Nutrition Tracker — n8n Workflow",
+        description: "Upload a food image, and n8n extracts nutritional data (macros, calories) using vision AI, logging it automatically.",
+        emoji: "🍲",
+        technologies: ["n8n", "AI Vision", "Automation", "Google Sheets"],
+        demo: "https://www.linkedin.com/posts/manthankachhadiyaa_automation-n8n-workflow-activity-7370121342794493952-GEaQ",
+      },
+      {
+        title: "Advanced n8n Code Node Workflow",
+        description: "Technical guide on deploying n8n Code Nodes to process complex JSON lists, fetch remote data, and manage binary payloads.",
+        emoji: "🔄",
+        technologies: ["n8n", "Code Node", "JavaScript", "Python"],
+        demo: "https://www.linkedin.com/posts/manthankachhadiyaa_n8n-automation-workflowautomation-activity-7383523192709173248-H9gw",
+      },
+      {
+        title: "AI Voice Agent for Customer Support",
+        description: "Conversational agent retrieving facts from product manual embeddings to answer customer support tickets via WhatsApp text and voice.",
+        emoji: "💬",
+        technologies: ["AI Agent", "MongoDB", "WhatsApp", "LangChain"],
+        demo: "https://www.linkedin.com/posts/manthankachhadiyaa_everyones-talking-about-chatbots-but-the-activity-7385379023935291392-wKR5",
+      }
     ];
   }
 
   loadSkills() {
     this.skills = {
-      programming: {
-        JavaScript: 95,
-        Python: 90,
-        "React.js": 85,
-        "Node.js": 88,
+      "Data Science": {
+        Python: 95,
+        "Machine Learning": 92,
+        "Deep Learning": 88,
+        SQL: 90,
       },
-      cloud: {
-        "Google Cloud": 92,
-        AWS: 85,
-        Azure: 80,
+      "AI Automation": {
+        "NLP & LLMs": 90,
+        "Automated Workflows": 88,
+        "MLOps": 85,
       },
-      databases: {
-        MongoDB: 90,
-        PostgreSQL: 85,
-        Redis: 82,
+      "Languages & Tools": {
+        Python: 95,
+        SQL: 90,
+        Git: 88,
+        Docker: 85,
       },
     };
   }
@@ -1131,12 +1141,13 @@ ${this.wrapWithColor("╰──────────────────�
       resume: {
         type: "directory",
         contents: {
-          "about.txt": { type: "file", content: "About me..." },
-          "skills.md": { type: "file", content: "# Skills..." },
+          "about.txt": { type: "file", content: "Data Scientist & AI Automation Expert based in India." },
+          "skills.md": { type: "file", content: "# Skills\n- Data Science & ML\n- Deep Learning & NLP\n- AI Agent Automation\n- MLOps & Databases" },
           projects: {
             type: "directory",
             contents: {
-              "project1.md": { type: "file", content: "Project 1 details..." },
+              "auraflow-ai.md": { type: "file", content: "AuraFlow AI: Agentic Workflows & Automation" },
+              "datainsight-pro.md": { type: "file", content: "DataInsight Pro: ML & Predictive Pipelines" },
             },
           },
         },
@@ -1168,11 +1179,11 @@ ${this.wrapWithColor("╰──────────────────�
       .map(
         (project) => `
       <div class="project-card">
-        <img src="${project.image}" alt="${
-          project.title
-        }" class="project-image">
+        <div class="project-image-placeholder">
+          <span class="project-emoji">${project.emoji}</span>
+        </div>
         <div class="project-details">
-          <h3 class="project-title">${project.title}</h3>
+          <h3 class="project-title">${project.emoji} ${project.title}</h3>
           <p class="project-description">${project.description}</p>
           <div class="project-tech">
             ${project.technologies
@@ -1185,10 +1196,7 @@ ${this.wrapWithColor("╰──────────────────�
           </div>
           <div class="project-links">
             <a href="${project.demo}" class="project-link" target="_blank">
-              <i class="fas fa-external-link-alt"></i> Demo
-            </a>
-            <a href="${project.repo}" class="project-link" target="_blank">
-              <i class="fab fa-github"></i> Repository
+              <i class="fab fa-linkedin"></i> View Post
             </a>
           </div>
         </div>
@@ -1249,15 +1257,10 @@ ${this.wrapWithColor("╰──────────────────�
     const outputElement = this.terminals[this.activeTerminal].input
       .closest(".terminal-content")
       .querySelector("[id^='output']");
-    this.printToOutput(outputElement, "Generating PDF resume...", "info");
-    // Placeholder for actual PDF generation
+    this.printToOutput(outputElement, "Opening PDF resume in a new tab...", "success");
     setTimeout(() => {
-      this.printToOutput(
-        outputElement,
-        "PDF generation is not yet implemented.",
-        "error"
-      );
-    }, 1000);
+      window.open("Manthan_Kachhadiya.pdf", "_blank");
+    }, 500);
   }
 
   // Mini-game - Snake game with p5.js
@@ -1838,7 +1841,7 @@ ${this.wrapWithColor("╰──────────────────�
 
     // Add terminal title
     const terminalTitle = document.createElement("div");
-    terminalTitle.textContent = "marjo@ballabani: ~/interactive-resume";
+    terminalTitle.textContent = "manthan@kachhadiya: ~/interactive-resume";
     terminalTitle.style.color = "#f8f8f2";
     terminalTitle.style.fontSize = "12px";
     terminalTitle.style.fontFamily = "'Fira Code', monospace";
@@ -1867,12 +1870,12 @@ ${this.wrapWithColor("╰──────────────────�
     asciiArt.style.fontSize = "10px";
     asciiArt.style.fontFamily = "'Fira Code', monospace";
     asciiArt.style.lineHeight = "1";
-    asciiArt.innerHTML = `███╗   ███╗ █████╗ ██████╗ ██╗ ██████╗
-████╗ ████║██╔══██╗██╔══██╗██║██╔═══██╗
-██╔████╔██║███████║██████╔╝██║██║   ██║
-██║╚██╔╝██║██╔══██║██╔══██╗██║██║   ██║
-██║ ╚═╝ ██║██║  ██║██║  ██║██║╚██████╔╝
-╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝ ╚═════╝ `;
+    asciiArt.innerHTML = `███╗   ███╗ █████╗ ███╗   ██╗████████╗██╗  ██╗ █████╗ ███╗   ██╗
+████╗ ████║██╔══██╗████╗  ██║╚══██╔══╝██║  ██║██╔══██╗████╗  ██║
+██╔████╔██║███████║██╔██╗ ██║   ██║   ███████║███████║██╔██╗ ██║
+██║╚██╔╝██║██╔══██║██║╚██╗██║   ██║   ██╔══██║██╔══██║██║╚██╗██║
+██║ ╚═╝ ██║██║  ██║██║ ╚████║   ██║   ██║  ██║██║  ██║██║ ╚████║
+╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝`;
     terminalContent.appendChild(asciiArt);
 
     // Add divider
@@ -1895,7 +1898,7 @@ ${this.wrapWithColor("╰──────────────────�
 
     // Add role
     const role = document.createElement("div");
-    role.textContent = "Software Engineer • Cloud Architect • Tech Lead";
+    role.textContent = "Data Scientist & AI Automation Expert";
     role.style.color = "#666666";
     role.style.fontSize = "10px";
     role.style.fontFamily = "'Fira Code', monospace";
@@ -2027,7 +2030,7 @@ ${this.wrapWithColor("╰──────────────────�
     urlContainer.style.textAlign = "center";
 
     const url = document.createElement("div");
-    url.textContent = "marjoballabani.me";
+    url.textContent = "manthan.me";
     url.style.color = "#87cefa";
     url.style.fontSize = "12px";
     url.style.fontFamily = "'Fira Code', monospace";

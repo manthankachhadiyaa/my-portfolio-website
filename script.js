@@ -790,79 +790,74 @@ ${this.wrapWithColor(
   showExperience(outputElement = this.output) {
     const experience = `<span style="color: #ffff00; font-weight: bold;">💼 Professional Experience</span>
 
+<span style="color: #00ffff;">ONBASE | Content Creator Intern</span>
+${this.wrapWithColor(
+  "July 2026 - Present | Remote",
+  "#ffffff"
+)}
+${this.wrapWithColor(
+  "Interning under founder Parth Jethva at OnBase, an on-demand construction worker booking platform.",
+  "#98fb98"
+)}
+
+• ${this.wrapWithColor("Content Strategy", "#ffa07a")} - ${this.wrapWithColor(
+      "Own LinkedIn presence and content strategy.",
+      "#ffffff"
+    )}
+• ${this.wrapWithColor("Team Onboarding", "#ffa07a")} - ${this.wrapWithColor(
+      "Support team onboarding initiatives.",
+      "#ffffff"
+    )}
+
 <span style="color: #00ffff;">NEXAGENT | Founder</span>
 ${this.wrapWithColor(
-  "Oct 2025 - Present | Surat, Gujarat, India",
+  "Oct 2025 - Present | Surat, Gujarat",
   "#ffffff"
 )}
 ${this.wrapWithColor(
-  "AI & automation agency for business scaling",
+  "Founded and lead Nexagent, an AI and automation studio.",
   "#98fb98"
 )}
 
-• ${this.wrapWithColor("AI Agency Founding", "#ffa07a")} - ${this.wrapWithColor(
-      "Founded an AI & automation agency helping businesses build scalable, automated workflows.",
+• ${this.wrapWithColor("AI Automation", "#ffa07a")} - ${this.wrapWithColor(
+      "Deliver AI Workflow Automation (n8n, Zapier, APIs) and AI Agent Development.",
       "#ffffff"
     )}
-• ${this.wrapWithColor("AI Agents & Chatbots", "#ffa07a")} - ${this.wrapWithColor(
-      "Designed and deployed AI agents, chatbots, and multi-step automation pipelines for clients.",
+• ${this.wrapWithColor("Consulting", "#ffa07a")} - ${this.wrapWithColor(
+      "Business Automation Consulting, and Custom AI Solutions.",
       "#ffffff"
     )}
-• ${this.wrapWithColor("Sales & Lead Automation", "#ffa07a")} - ${this.wrapWithColor(
-      "Built lead generation and sales automation systems using Make, Zapier, and custom logic.",
-      "#ffffff"
-    )}
-• ${this.wrapWithColor("Client Projects", "#ffa07a")} - ${this.wrapWithColor(
-      "Managed end-to-end client projects from discovery to deployment.",
+• ${this.wrapWithColor("Lead Generation", "#ffa07a")} - ${this.wrapWithColor(
+      "Build cold outreach and lead-generation pipelines targeting high-margin niches.",
       "#ffffff"
     )}
 
 ${this.wrapWithColor("Technologies used:", "#00ffff")} ${this.wrapWithColor(
-      "Make.com, Zapier, n8n, LangChain, LangGraph, OpenAI, Python, SQL, API integrations",
+      "n8n, Zapier, Apollo.io, AI APIs",
       "#87cefa"
     )}
 
-<span style="color: #00ffff;">BULDRR AI | Automation Developer</span>
+<span style="color: #00ffff;">BULDRR AI | Automation Developer Intern</span>
 ${this.wrapWithColor(
-  "Sep 2025 - Nov 2025 | India",
+  "Sep 2025 - Nov 2025 (3 mos) | Remote",
   "#ffffff"
 )}
 ${this.wrapWithColor(
-  "AI automation development for client projects",
+  "Developed and maintained automation workflows for business operations.",
   "#98fb98"
 )}
 
-• ${this.wrapWithColor("Automation Development", "#ffa07a")} - ${this.wrapWithColor(
-      "Developed intelligent automation workflows and AI-driven systems for clients.",
+• ${this.wrapWithColor("Integration", "#ffa07a")} - ${this.wrapWithColor(
+      "Integrated AI tools and APIs into existing business systems.",
       "#ffffff"
     )}
-• ${this.wrapWithColor("AI Pipeline Building", "#ffa07a")} - ${this.wrapWithColor(
-      "Built end-to-end automation pipelines integrating APIs, LLMs, and business tools.",
+• ${this.wrapWithColor("Optimization", "#ffa07a")} - ${this.wrapWithColor(
+      "Optimized manual processes into scalable, automated pipelines.",
       "#ffffff"
     )}
 
 ${this.wrapWithColor("Technologies used:", "#00ffff")} ${this.wrapWithColor(
-      "Python, n8n, Make.com, OpenAI APIs, LangChain, SQL",
-      "#87cefa"
-    )}
-
-<span style="color: #00ffff;">AI CONTENT CREATOR | 2024 - Present</span>
-${this.wrapWithColor(
-  "Creating educational content on AI, automation & LLMs",
-  "#98fb98"
-)}
-
-• ${this.wrapWithColor("Content Creation", "#ffa07a")} - ${this.wrapWithColor(
-      "Creating content on AI tools, agents, and automation to help people leverage AI to grow.",
-      "#ffffff"
-    )}
-• ${this.wrapWithColor("LinkedIn Newsletter", "#ffa07a")} - ${this.wrapWithColor(
-      '"Will AI Take Your Job?" — Published on LinkedIn.',
-      "#ffffff"
-    )}
-
-${this.wrapWithColor("Platforms:", "#00ffff")} ${this.wrapWithColor(
-      "LinkedIn, Instagram (@manthankachhadiyaa)",
+      "AI APIs, Workflow Automation Tools",
       "#87cefa"
     )}`;
 
@@ -880,7 +875,7 @@ ${this.wrapWithColor(
   "#ff8c00"
 )}
 ${this.wrapWithColor("│", "#ff8c00")}${this.wrapWithColor(
-      " Bachelor of Information Technology ",
+      " Bachelor of Engineering (BE) | IT ",
       "#ffffff"
     )}${this.wrapWithColor("│", "#ff8c00")}
 ${this.wrapWithColor(
@@ -889,15 +884,15 @@ ${this.wrapWithColor(
 )}
 
 ${this.wrapWithColor("🏛️ Institution:", "#ff8c00")} ${this.wrapWithColor(
-      "Gujarat Technological University",
+      "Shantilal Shah Government Engineering College",
       "#ffffff"
     )}
-${this.wrapWithColor("📅 Duration:", "#ff8c00")}    ${this.wrapWithColor(
-      "2024 - 2028 (In Progress)",
+${this.wrapWithColor("📅 Status:", "#ff8c00")}      ${this.wrapWithColor(
+      "Current Semester: 5rd",
       "#ffffff"
     )}
-${this.wrapWithColor("📍 Location:", "#ff8c00")}    ${this.wrapWithColor(
-      "Gujarat, India",
+${this.wrapWithColor("📊 CGPA:", "#ff8c00")}        ${this.wrapWithColor(
+      "7.50",
       "#ffffff"
     )}
 
@@ -923,12 +918,18 @@ ${this.wrapWithColor(
   showSkills(outputElement = this.output) {
     const skills = `<span style="color: #ffff00; font-weight: bold;">🛠️ SKILLS</span>
 
-• ${this.wrapWithColor("Python & R Programming", "#ffffff")}
-• ${this.wrapWithColor("Machine Learning & Deep Learning (Scikit-Learn, PyTorch, TensorFlow)", "#ffffff")}
-• ${this.wrapWithColor("Natural Language Processing (NLP) & LLM Fine-Tuning", "#ffffff")}
-• ${this.wrapWithColor("AI Automation & Agentic Workflows (CrewAI, LangGraph, n8n, Make.com)", "#ffffff")}
-• ${this.wrapWithColor("Data Engineering & Databases (SQL, PostgreSQL, MongoDB, Pinecone, Redis)", "#ffffff")}
-• ${this.wrapWithColor("MLOps & Cloud Infrastructure (Docker, Git/GitHub, AWS, MLflow)", "#ffffff")}`;
+• ${this.wrapWithColor("Programming Languages:", "#00ffff")} ${this.wrapWithColor("Python", "#ffffff")}
+• ${this.wrapWithColor("Generative AI:", "#00ffff")} ${this.wrapWithColor("RAG, LangChain, langGraph", "#ffffff")}
+• ${this.wrapWithColor("API:", "#00ffff")} ${this.wrapWithColor("FastAPI", "#ffffff")}
+• ${this.wrapWithColor("Data Analysis & Visualization:", "#00ffff")} ${this.wrapWithColor("Power BI, Pandas, NumPy, Matplotlib", "#ffffff")}
+• ${this.wrapWithColor("Database Management:", "#00ffff")} ${this.wrapWithColor("SQL, Vector DB, Excel", "#ffffff")}
+• ${this.wrapWithColor("Mathematics:", "#00ffff")} ${this.wrapWithColor("Probability, Statistics", "#ffffff")}
+• ${this.wrapWithColor("Version Control:", "#00ffff")} ${this.wrapWithColor("Git, GitHub", "#ffffff")}
+• ${this.wrapWithColor("Other Tools:", "#00ffff")} ${this.wrapWithColor("Jupyter Notebook, Google Colab", "#ffffff")}
+• ${this.wrapWithColor("Automation Platforms:", "#00ffff")} ${this.wrapWithColor("n8n, make.com, Relevance AI, Google Opal", "#ffffff")}
+• ${this.wrapWithColor("AI Coding Tools:", "#00ffff")} ${this.wrapWithColor("Claude Code, Cursor, Antigravity, Replit", "#ffffff")}
+• ${this.wrapWithColor("AI Creative & Video Tools:", "#00ffff")} ${this.wrapWithColor("Google Flow, Higgsfield, Pictory AI, Manus AI, pletor ai, Bolt", "#ffffff")}
+• ${this.wrapWithColor("Voice & Chat AI:", "#00ffff")} ${this.wrapWithColor("Claude, ElevenLabs, Lovable, Vapi", "#ffffff")}`;
 
     const skillsDiv = document.createElement("div");
     skillsDiv.innerHTML = skills;
@@ -1049,90 +1050,73 @@ ${this.wrapWithColor("╰──────────────────�
         demo: "https://www.linkedin.com/posts/manthankachhadiyaa_just-built-a-simple-yet-powerful-expense-activity-7353767290154172417-VgeQ",
       },
       {
-        title: "Power BI & SQL Analytics Dashboard",
-        description: "Interactive dashboard analyzing sales, inventory, and KPIs. Delivers real-time business insights and data visualization.",
+        title: "Chat with YouTube - AI Video Summarizer",
+        description: "Application that enables users to ask questions about YouTube videos and get real-time answers using video transcripts via a FastAPI backend.",
+        emoji: "🎥",
+        technologies: ["LangChain", "Streamlit", "Gemini AI"],
+        demo: "#",
+      },
+      {
+        title: "Sales & Inventory Dashboard for Aliq Hardware",
+        description: "Interactive Power BI dashboard analyzing sales trends, inventory levels, and product performance. Delivers real-time business insights.",
         emoji: "📊",
-        technologies: ["Power BI", "Excel", "MySQL", "SQL"],
-        demo: "https://www.linkedin.com/posts/manthankachhadiyaa_dataanalytics-powerbi-sql-activity-7360216694667018240-hP_S",
+        technologies: ["Power BI", "Excel", "MySQL"],
+        demo: "https://www.linkedin.com/posts/manthankachhadiyaa_powerbi-dataanalytics-mysql-activity-7352632906437095425-EDUv",
       },
       {
-        title: "Customer Support Email Automation System",
-        description: "AI inbox monitor that automatically classifies emails, drafts contextual responses using Gemini, and prepares drafts in Gmail.",
-        emoji: "✉️",
-        technologies: ["n8n", "Gemini", "Gmail API", "Automation"],
-        demo: "https://www.linkedin.com/posts/manthankachhadiyaa_nocode-automation-aiagents-activity-7354394017356267520-2pA8",
+        title: "Browser Agent Automation with Airtop",
+        description: "Fully-autonomous browser agent performing human-like web tasks like clicking, typing, and navigating without a single line of code.",
+        emoji: "🌐",
+        technologies: ["n8n", "Slack", "Airtable", "ChatGPT"],
+        demo: "https://www.linkedin.com/posts/manthankachhadiyaa_automation-n8n-browserautomation-activity-7361083016397398016--Hkx",
       },
       {
-        title: "Business Task Automation (99% Success)",
-        description: "n8n automation framework improving autonomous agent success rates to 99% using smart retries, error recovery, and workflow optimization.",
+        title: "Business Task Automation",
+        description: "Scalable automation framework improving autonomous agent success rates to 99% using smart retries, error recovery, and optimization.",
         emoji: "⚡",
-        technologies: ["n8n", "Gemini", "Lovable", "AI Agents"],
+        technologies: ["n8n", "Lovable", "Gemini", "Google Sheets"],
         demo: "https://www.linkedin.com/posts/manthankachhadiyaa_nocode-automation-n8n-activity-7356221501617938432--F5m",
       },
       {
-        title: "AI Assistant \"JARVIS\"-Style",
-        description: "Voice-activated, hands-free personal assistant orchestrating system actions. No-code workflows with human-like speech response.",
+        title: "AI Assistant (\"JARVIS\"-Style)",
+        description: "Voice-activated, hands-free personal assistant orchestrating system actions with Lovable UI and ElevenLabs voice.",
         emoji: "🎤",
-        technologies: ["n8n", "ChatGPT", "ElevenLabs", "Lovable"],
+        technologies: ["n8n", "Email", "ChatGPT", "Calendar", "WhatsApp"],
         demo: "https://www.linkedin.com/posts/manthankachhadiyaa_meet-jarvis-my-personal-automation-assistant-activity-7354094810841972738-yN00",
       },
       {
-        title: "AI-Powered Lead Automation",
+        title: "AI-Powered Lead Automation Workflow",
         description: "End-to-end lead workflow executing outbound calling, automated CRM updates, and personalized email follow-ups with zero manual entry.",
         emoji: "🎯",
-        technologies: ["Make.com", "Airtable", "GPT", "Vapi"],
+        technologies: ["make.com", "Airtable", "ChatGPT", "Email", "Slack"],
         demo: "https://www.linkedin.com/posts/manthankachhadiyaa_automation-salesautomation-airtable-activity-7355650817980256256-sZ5v",
-      },
-      {
-        title: "City Gym Finder — Google Opal",
-        description: "Google Maps integration querying and listing top-rated local gyms in any city, featuring ratings, contact information, and websites.",
-        emoji: "🔮",
-        technologies: ["Google Opal", "Google Maps", "No-Code"],
-        demo: "https://www.linkedin.com/posts/manthankachhadiyaa_googleopal-nocode-automation-activity-7358051670192230401-IQQh",
-      },
-      {
-        title: "Nutrition Tracker — n8n Workflow",
-        description: "Upload a food image, and n8n extracts nutritional data (macros, calories) using vision AI, logging it automatically.",
-        emoji: "🍲",
-        technologies: ["n8n", "AI Vision", "Automation", "Google Sheets"],
-        demo: "https://www.linkedin.com/posts/manthankachhadiyaa_automation-n8n-workflow-activity-7370121342794493952-GEaQ",
-      },
-      {
-        title: "Advanced n8n Code Node Workflow",
-        description: "Technical guide on deploying n8n Code Nodes to process complex JSON lists, fetch remote data, and manage binary payloads.",
-        emoji: "🔄",
-        technologies: ["n8n", "Code Node", "JavaScript", "Python"],
-        demo: "https://www.linkedin.com/posts/manthankachhadiyaa_n8n-automation-workflowautomation-activity-7383523192709173248-H9gw",
-      },
-      {
-        title: "AI Voice Agent for Customer Support",
-        description: "Conversational agent retrieving facts from product manual embeddings to answer customer support tickets via WhatsApp text and voice.",
-        emoji: "💬",
-        technologies: ["AI Agent", "MongoDB", "WhatsApp", "LangChain"],
-        demo: "https://www.linkedin.com/posts/manthankachhadiyaa_everyones-talking-about-chatbots-but-the-activity-7385379023935291392-wKR5",
       }
     ];
   }
 
   loadSkills() {
     this.skills = {
-      "Data Science": {
-        Python: 95,
-        "Machine Learning": 92,
-        "Deep Learning": 88,
-        SQL: 90,
+      "Data Science & Math": {
+        "Python": 95,
+        "Power BI": 90,
+        "Pandas/NumPy": 88,
+        "Probability/Stats": 85,
+      },
+      "Generative AI & APIs": {
+        "LangChain/LangGraph": 92,
+        "FastAPI": 88,
+        "RAG": 90,
       },
       "AI Automation": {
-        "NLP & LLMs": 90,
-        "Automated Workflows": 88,
-        "MLOps": 85,
+        "n8n/make.com": 95,
+        "Relevance AI": 85,
+        "Google Opal": 85,
       },
-      "Languages & Tools": {
-        Python: 95,
-        SQL: 90,
-        Git: 88,
-        Docker: 85,
-      },
+      "Databases & Tools": {
+        "SQL/Vector DB": 90,
+        "Git/GitHub": 92,
+        "AI Coding Tools": 95,
+      }
     };
   }
 
